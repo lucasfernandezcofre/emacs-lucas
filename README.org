@@ -1,6 +1,13 @@
 #+title: Emacs Config
 #+author: Leandrus Fanzec
 
+* INTRODUCCION
+
+Dado que perdi mi cuenta anterior de github, he tenido que volver a
+crear un nuevo repositorio para mantener una version mucho mas
+simplificada que la anterior.
+
+
 #+begin_src emacs-lisp
   (menu-bar-mode -1)
   (tool-bar-mode -1)
